@@ -1,66 +1,66 @@
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery-validation\LICENSE.md
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.slim.min.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.min.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery-validation\dist\jquery.validate.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.slim.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\css\site.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.slim.min.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.min.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\favicon.ico
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\js\site.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery-validation\dist\additional-methods.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\js\home.js
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\jquery\LICENSE.txt
-E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery-validation\LICENSE.md
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.slim.min.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.min.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.slim.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\css\site.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.slim.min.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.min.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\favicon.ico
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\js\site.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery\dist\jquery.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery-validation\dist\additional-methods.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\js\home.js
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\jquery\LICENSE.txt
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
 wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\imgs\bgintro.png

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CP2.Architecture")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ae905149ba17a0e4f91acda0f5f1094bfb21d04")]
 [assembly: System.Reflection.AssemblyProductAttribute("CP2.Architecture")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CP2.Architecture")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

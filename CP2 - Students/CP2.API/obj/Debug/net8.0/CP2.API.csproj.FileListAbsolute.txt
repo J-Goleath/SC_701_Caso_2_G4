@@ -70,3 +70,40 @@ E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.API\obj\Deb
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.pdb
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.genruntimeconfig.cache
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.API\obj\Debug\net8.0\ref\CP2.API.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\appsettings.Development.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\appsettings.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\CP2.API.staticwebassets.endpoints.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\CP2.API.exe
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\CP2.API.deps.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\CP2.API.runtimeconfig.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\CP2.API.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\CP2.API.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.csproj.AssemblyReference.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.AssemblyInfoInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.AssemblyInfo.cs
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.csproj.CoreCompileInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.MvcApplicationPartsAssemblyInfo.cs
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.MvcApplicationPartsAssemblyInfo.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.sourcelink.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\scopedcss\bundle\CP2.API.styles.css
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\staticwebassets.build.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\staticwebassets.development.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\swae.build.ex.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.csproj.Up2Date
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\refint\CP2.API.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\CP2.API.genruntimeconfig.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.API\obj\Debug\net8.0\ref\CP2.API.dll

@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|solutionrelative:cp2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|solutionrelative:cp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013B07FF-19DE-4A53-B996-4158E64223EA}|CP2.Core\\CP2.Core.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2.core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{013B07FF-19DE-4A53-B996-4158E64223EA}|CP2.Core\\CP2.Core.csproj|solutionrelative:cp2.core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "CP2\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "CP2\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwDEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T01:42:22.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Core\\appsettings.json",
+              "RelativeDocumentMoniker": "CP2.Core\\appsettings.json",
+              "ToolTip": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Core\\appsettings.json",
+              "RelativeToolTip": "CP2.Core\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-03T01:15:52.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2\\appsettings.json",
+              "RelativeDocumentMoniker": "CP2\\appsettings.json",
+              "ToolTip": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2\\appsettings.json",
+              "RelativeToolTip": "CP2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-03T01:15:52.441Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 202,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

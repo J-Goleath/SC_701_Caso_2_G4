@@ -44,3 +44,19 @@ E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Data\obj\De
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.pdb
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.genruntimeconfig.cache
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Data\obj\Debug\net9.0\ref\CP2.Data.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\bin\Debug\net9.0\CP2.Data.deps.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\bin\Debug\net9.0\CP2.Data.runtimeconfig.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\bin\Debug\net9.0\CP2.Data.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\bin\Debug\net9.0\CP2.Data.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.csproj.AssemblyReference.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.AssemblyInfoInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.AssemblyInfo.cs
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.csproj.CoreCompileInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.sourcelink.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\refint\CP2.Data.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.genruntimeconfig.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\ref\CP2.Data.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.csproj.Up2Date

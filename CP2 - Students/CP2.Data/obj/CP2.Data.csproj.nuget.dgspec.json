@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "E:\\repositories\\UFide\\Progra Avanzada Web\\PAW-CP2\\CP2 - Students\\CP2.Data\\CP2.Data.csproj": {}
+    "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Data\\CP2.Data.csproj": {}
   },
   "projects": {
-    "E:\\repositories\\UFide\\Progra Avanzada Web\\PAW-CP2\\CP2 - Students\\CP2.Data\\CP2.Data.csproj": {
+    "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Data\\CP2.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\repositories\\UFide\\Progra Avanzada Web\\PAW-CP2\\CP2 - Students\\CP2.Data\\CP2.Data.csproj",
+        "projectUniqueName": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Data\\CP2.Data.csproj",
         "projectName": "CP2.Data",
-        "projectPath": "E:\\repositories\\UFide\\Progra Avanzada Web\\PAW-CP2\\CP2 - Students\\CP2.Data\\CP2.Data.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "E:\\repositories\\UFide\\Progra Avanzada Web\\PAW-CP2\\CP2 - Students\\CP2.Data\\obj\\",
+        "projectPath": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Data\\CP2.Data.csproj",
+        "packagesPath": "C:\\Users\\jgole\\.nuget\\packages\\",
+        "outputPath": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Data\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "E:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\jgole\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,11 +26,11 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {}
           }
@@ -45,10 +45,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "dependencies": {
             "Microsoft.EntityFrameworkCore.Design": {
@@ -79,26 +80,12 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[9.0.13, 9.0.13]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[9.0.13, 9.0.13]"
-            },
-            {
-              "name": "Microsoft.WindowsDesktop.App.Ref",
-              "version": "[9.0.13, 9.0.13]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

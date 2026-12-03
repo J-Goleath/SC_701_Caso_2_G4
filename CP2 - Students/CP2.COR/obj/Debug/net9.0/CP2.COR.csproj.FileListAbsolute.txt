@@ -20,3 +20,16 @@ E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.COR\obj\Deb
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.COR\obj\Debug\net9.0\refint\CP2.COR.dll
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.COR\obj\Debug\net9.0\CP2.COR.pdb
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.COR\obj\Debug\net9.0\ref\CP2.COR.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\bin\Debug\net9.0\CP2.COR.deps.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\bin\Debug\net9.0\CP2.COR.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\bin\Debug\net9.0\CP2.COR.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\CP2.COR.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\CP2.COR.AssemblyInfoInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\CP2.COR.AssemblyInfo.cs
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\CP2.COR.csproj.CoreCompileInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\CP2.COR.sourcelink.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\CP2.COR.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\refint\CP2.COR.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\CP2.COR.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\ref\CP2.COR.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.COR\obj\Debug\net9.0\CP2.COR.csproj.Up2Date

@@ -53,3 +53,21 @@ E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Core\obj\De
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Core\obj\Debug\net9.0\refint\CP2.Core.dll
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.pdb
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Core\obj\Debug\net9.0\ref\CP2.Core.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\bin\Debug\net9.0\CP2.Core.deps.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\bin\Debug\net9.0\CP2.Core.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\bin\Debug\net9.0\CP2.Core.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\bin\Debug\net9.0\CP2.Architecture.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\bin\Debug\net9.0\CP2.Data.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\bin\Debug\net9.0\CP2.Architecture.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\bin\Debug\net9.0\CP2.Data.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.csproj.AssemblyReference.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.AssemblyInfoInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.AssemblyInfo.cs
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.csproj.CoreCompileInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.sourcelink.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.csproj.Up2Date
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\refint\CP2.Core.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\CP2.Core.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Core\obj\Debug\net9.0\ref\CP2.Core.dll

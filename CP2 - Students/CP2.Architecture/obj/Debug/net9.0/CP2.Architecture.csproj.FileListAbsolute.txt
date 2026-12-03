@@ -34,3 +34,16 @@ E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Architectur
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\refint\CP2.Architecture.dll
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\CP2.Architecture.pdb
 E:\repositories\UFide\Progra Avanzada Web\PAW-CP2\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\ref\CP2.Architecture.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\bin\Debug\net9.0\CP2.Architecture.deps.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\bin\Debug\net9.0\CP2.Architecture.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\bin\Debug\net9.0\CP2.Architecture.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\CP2.Architecture.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\CP2.Architecture.AssemblyInfoInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\CP2.Architecture.AssemblyInfo.cs
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\CP2.Architecture.csproj.CoreCompileInputs.cache
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\CP2.Architecture.sourcelink.json
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\CP2.Architecture.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\refint\CP2.Architecture.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\CP2.Architecture.pdb
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\ref\CP2.Architecture.dll
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Architecture\obj\Debug\net9.0\CP2.Arch.EA31FCE4.Up2Date
