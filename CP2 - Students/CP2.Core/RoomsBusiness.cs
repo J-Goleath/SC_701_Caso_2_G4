@@ -68,18 +68,32 @@ public class RoomsBusiness(
     }
 
     public async Task<bool> SolutionRoom1Async(int x)
-    {        
-        // resuelven 
-        //var resultHash = Evaluate(1, x);
-        //var resultApi = await CallApiAsync("test", x);
-        //return (resultHash && resultApi);
-        return true;
+    {
+        // Para cada x entre 2 y 10: resultado = {x}{x^2}{3x}{x^3}
+        var answer = Enumerable.Range(2, 9)
+            .Select(v => $"{v}{v * v}{3 * v}{v * v * v}")
+            .FirstOrDefault(r => Evaluate(1, r));
+        await Task.CompletedTask;
+        return answer is not null && answer == x.ToString();
     }
 
     public async Task<bool> SolutionRoom2Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        // Tip "miguel plumas" = Michael Feathers, quien acuñó el acrónimo SOLID.
+        // Cada recuadro del room es un principio; la respuesta es la inicial de cada uno.
+        string[] principles =
+        [
+        "Single Responsibility",
+        "Open Closed",
+        "Liskov Substitution",
+        "Interface Segregation",
+        "Dependency Inversion"
+        ];
+
+        code = string.Concat(principles.Select(p => p[0])); // "SOLID"
+
+        await Task.CompletedTask;
+        return Evaluate(2, code);
     }
 
     public async Task<bool> SolutionRoom3Async(string code)
@@ -138,11 +152,8 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom12Async(string code)
     {
-        string[] packets = ["11000000", "10110010", "00110010", "00101110"];
-        code = string.Join(".", packets.Select(p => Convert.ToInt32(p, 2)));
-
-        await Task.CompletedTask;
-        return Evaluate(12, code);
+        // solucion aqui
+        return true; // Placeholder logic
     }
 
     public async Task<bool> SolutionRoom13Async(string code)
@@ -153,11 +164,8 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom14Async(string code)
     {
-        var bits = "01000101 01011000 01001001 01010100".Split(' ');
-        code = new string(bits.Select(b => (char)Convert.ToInt32(b, 2)).ToArray());
-
-        await Task.CompletedTask;
-        return Evaluate(14, code);
+        // solucion aqui
+        return true; // Placeholder logic
     }
 
     public async Task<bool> CanExitTheRoomsAsync()
