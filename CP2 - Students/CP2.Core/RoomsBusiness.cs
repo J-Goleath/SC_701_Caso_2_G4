@@ -138,8 +138,11 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom12Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        string[] packets = ["11000000", "10110010", "00110010", "00101110"];
+        code = string.Join(".", packets.Select(p => Convert.ToInt32(p, 2)));
+
+        await Task.CompletedTask;
+        return Evaluate(12, code);
     }
 
     public async Task<bool> SolutionRoom13Async(string code)
@@ -150,8 +153,11 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom14Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        var bits = "01000101 01011000 01001001 01010100".Split(' ');
+        code = new string(bits.Select(b => (char)Convert.ToInt32(b, 2)).ToArray());
+
+        await Task.CompletedTask;
+        return Evaluate(14, code);
     }
 
     public async Task<bool> CanExitTheRoomsAsync()
