@@ -1,6 +1,10 @@
 using CP2.Architecture;
 using CP2.Architecture.Providers;
 using CP2.Data.Global;
+using CP2.Data.Models;
+using Microsoft.EntityFrameworkCore;
+using System.Globalization;
+using System.Text;
 using System.Text.Json;
 
 namespace CP2.Core;
@@ -28,9 +32,53 @@ public interface IRoomsBusiness
 public class RoomsBusiness(
     IRestProvider restProvider,
     SecureHashService secureHashService,
-    IReadOnlyDictionary<int, string> roomConfigs) : RoomsBase(restProvider, secureHashService, roomConfigs), IRoomsBusiness
+    IReadOnlyDictionary<int, string> roomConfigs,
+    FoodbankContext foodbankContext) : RoomsBase(restProvider, secureHashService, roomConfigs), IRoomsBusiness
 {
     private readonly IRestProvider _restProvider = restProvider;
+    private readonly FoodbankContext _foodbankContext = foodbankContext;
+
+    // ===== Room 4: sopa de letras "OOP Puzzle" (copia de wwwroot/media/puzzle.png) =====
+    // Cada string es una fila (Row 1..25) y cada letra una columna (A..Y).
+    private static readonly string[] Room4Grid =
+    [
+        "PSCLCLVIGOQZXNJOLUXDPFFIE",
+        "UOJNYEBSXSYAWVQTEQJKBARNU",
+        "UGLOFHGWDVGWZRUXWDBKMJCCB",
+        "SBGIAARSMMTBPLHGEAQJRAVOD",
+        "AQOPMJSVIBDXWRABETOWPEYRB",
+        "ATQGOOBACQJBFTLIWBZSUSWHZ",
+        "IHUGQTRPWYCRBNQHLLLHHDNET",
+        "PXKQVBGFKICAATWFVAIIRRXRA",
+        "FKZHVHAVIWBPEWUUMKLFXOCEC",
+        "YMCICVITHSGNIZKIMUOGYAJNY",
+        "DJWQMXJCPMMWZFEKNMWIQEBCD",
+        "OOIOCMPEJXTOTNKVIHDZTIGIU",
+        "KZUJDHJIFWKCTXIIFMCGYUGAQ",
+        "QJHBGBINNDBOCLJUOCOQFHRUS",
+        "EAYJUPUJENXJNABSTRACCIONT",
+        "FYLTTSMOIQFFAVJWCEBREJKHM",
+        "QARSVSJTTFYEFVPLFDWKPPDHF",
+        "TPFZGULQTUKNAONMPDRWMOYNZ",
+        "KOEPASUMQBSJPMPHOIUKEXTFI",
+        "OPXWLGIYGYIVSSMFMIBLFPHHI",
+        "ELGMRPJSQABUUUACEPDBRLCHM",
+        "DFPSKGIADOGWNJGLQJOSWASEV",
+        "VLGECQLJVOLTCLNNXUSPTPUMH",
+        "SXGSPLUJBCQGPCVBOLGZOXXXV",
+        "VLTRWEQZFHGEFAHMBRQCVTJED"
+    ];
+
+    // Los 4 pilares de la POO (la imagen de las 4 columnas es la pista).
+    // Ojo: en la sopa "encapsulamiento" viene escrito ENCAPSLAMIENTO (sin la U), por eso se aceptan las dos formas.
+    private static readonly Dictionary<string, string> Room4Pillars = new()
+    {
+        ["ABSTRACCION"] = "ABSTRACCION",
+        ["HERENCIA"] = "HERENCIA",
+        ["POLIMORFISMO"] = "POLIMORFISMO",
+        ["ENCAPSULAMIENTO"] = "ENCAPSULAMIENTO",
+        ["ENCAPSLAMIENTO"] = "ENCAPSULAMIENTO"
+    };
 
     public async Task<bool> SolutionTestAsync(string code)
     {
@@ -104,14 +152,123 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom4Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        // Tip "Inicio semana 11" + imagen de 4 columnas = los 4 pilares de la POO.
+        // La vista manda un JSON con las 4 palabras y sus coordenadas (columna A-Y, fila 1-25).
+        await Task.CompletedTask;
+        if (string.IsNullOrWhiteSpace(code))
+            return false;
+
+        List<(string Word, string StartCol, int StartRow, string EndCol, int EndRow)> words = [];
+        try
+        {
+            using var doc = JsonDocument.Parse(code);
+            foreach (var item in doc.RootElement.GetProperty("foundWords").EnumerateArray())
+            {
+                var start = item.GetProperty("start");
+                var end = item.GetProperty("end");
+                words.Add((
+                    item.GetProperty("word").GetString() ?? string.Empty,
+                    start.GetProperty("column").GetString() ?? string.Empty,
+                    start.GetProperty("row").GetInt32(),
+                    end.GetProperty("column").GetString() ?? string.Empty,
+                    end.GetProperty("row").GetInt32()));
+            }
+        }
+        catch (Exception ex) when (ex is JsonException or KeyNotFoundException or InvalidOperationException or FormatException)
+        {
+            return false;
+        }
+
+        if (words.Count != 4)
+            return false;
+
+        var pillarsFound = new HashSet<string>();
+        foreach (var w in words)
+        {
+            var normalized = NormalizeWord(w.Word);
+
+            // 1. Tiene que ser uno de los 4 pilares.
+            if (!Room4Pillars.TryGetValue(normalized, out var pillar))
+                return false;
+
+            // 2. Las coordenadas tienen que apuntar exactamente a esa palabra en la sopa.
+            if (ReadWordFromGrid(w.StartCol, w.StartRow, w.EndCol, w.EndRow) != normalized)
+                return false;
+
+            pillarsFound.Add(pillar);
+        }
+
+        // 3. Los 4 pilares, sin repetir.
+        if (pillarsFound.Count != 4)
+            return false;
+
+        // Si llegó hasta aquí: son los 4 pilares, cada uno en su posición real de la sopa.
+        // Nota: se valida contra la sopa porque el formato exacto del hash de la Room 4
+        // no viene en el enunciado (pendiente de confirmar con la explicación del profe).
+        return true;
+    }
+
+    // Quita tildes, espacios y pasa a mayúsculas: "Abstracción" -> "ABSTRACCION".
+    private static string NormalizeWord(string word)
+    {
+        var decomposed = word.Trim().ToUpperInvariant().Normalize(NormalizationForm.FormD);
+        var sb = new StringBuilder();
+        foreach (var ch in decomposed)
+        {
+            if (CharUnicodeInfo.GetUnicodeCategory(ch) != UnicodeCategory.NonSpacingMark && !char.IsWhiteSpace(ch))
+                sb.Append(ch);
+        }
+        return sb.ToString().Normalize(NormalizationForm.FormC);
+    }
+
+    // Lee las letras de la sopa entre dos coordenadas (horizontal, vertical o diagonal).
+    private static string? ReadWordFromGrid(string startCol, int startRow, string endCol, int endRow)
+    {
+        if (startCol.Length != 1 || endCol.Length != 1)
+            return null;
+
+        int c1 = char.ToUpperInvariant(startCol[0]) - 'A', c2 = char.ToUpperInvariant(endCol[0]) - 'A';
+        int r1 = startRow - 1, r2 = endRow - 1;
+        int size = Room4Grid.Length;
+
+        if (c1 < 0 || c1 >= size || c2 < 0 || c2 >= size || r1 < 0 || r1 >= size || r2 < 0 || r2 >= size)
+            return null;
+
+        int dr = Math.Sign(r2 - r1), dc = Math.Sign(c2 - c1);
+        int length = Math.Max(Math.Abs(r2 - r1), Math.Abs(c2 - c1)) + 1;
+
+        // Solo líneas rectas: si es diagonal, tiene que avanzar igual en filas y columnas.
+        if (dr != 0 && dc != 0 && Math.Abs(r2 - r1) != Math.Abs(c2 - c1))
+            return null;
+
+        var sb = new StringBuilder();
+        for (int i = 0; i < length; i++)
+            sb.Append(Room4Grid[r1 + dr * i][c1 + dc * i]);
+
+        return sb.ToString();
     }
 
     public async Task<bool> SolutionRoom5Async()
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        // SQL original:
+        //   SELECT [Ingredients] FROM [Foodbank].[dbo].[FoodItems]
+        //   WHERE Ingredients LIKE '%game%' AND Price BETWEEN 6.5 AND 7 AND IsPerishable = 1;
+        // Mismo query en LINQ (EF Core traduce Contains a LIKE '%game%'):
+        var ingredients = await _foodbankContext.FoodItems
+            .AsNoTracking()
+            .Where(f => f.Ingredients != null
+                        && f.Ingredients.Contains("game")
+                        && f.Price >= 6.5m && f.Price <= 7m      // BETWEEN incluye los extremos
+                        && f.IsPerishable == true)
+            .Select(f => f.Ingredients!)
+            .ToListAsync();
+
+        if (ingredients.Count == 0)
+            return false;
+
+        // Respuesta: los ingredients separados por coma, ej. "x, y, z, a".
+        var code = string.Join(", ", ingredients);
+        return Evaluate(5, code) || Evaluate(5, string.Join(",", ingredients));
     }
 
     public async Task<bool> SolutionRoom6Async(int num)
@@ -122,8 +279,19 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom7Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        // "Obtenga el usuario de Foodbank de la tabla User".
+        // 1. El valor escrito tiene que existir en la tabla Users (como nombre de usuario, correo o nombre completo).
+        // 2. Además tiene que coincidir con el hash configurado para la Room 7.
+        if (string.IsNullOrWhiteSpace(code))
+            return false;
+
+        var value = code.Trim();
+
+        var exists = await _foodbankContext.Users
+            .AsNoTracking()
+            .AnyAsync(u => u.Name == value || u.Email == value || u.FullName == value);
+
+        return exists && Evaluate(7, value);
     }
 
     public async Task<bool> SolutionRoom8Async()
