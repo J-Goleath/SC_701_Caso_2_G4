@@ -41,33 +41,42 @@
 
         .binary-hotspot {
             position: fixed;
-            z-index: 30;
-            width: 100px;
-            height: 100px;
+            z-index: 9999;
+            width: 90px;
+            height: 90px;
             border-radius: 50%;
-            background: transparent;
+            background: rgba(160, 130, 255, 0.12);
+            border: 1px solid rgba(180, 150, 255, 0.45);
+            box-shadow: 0 0 30px rgba(160, 130, 255, 0.8);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.15s ease;
         }
 
         .binary-exit {
             position: fixed;
-            z-index: 29;
+            z-index: 10000;
+            left: 50%;
+            bottom: 12%;
+            transform: translateX(-50%);
+            max-width: 90vw;
+            text-align: center;
             font-family: "Consolas", "Courier New", monospace;
             font-size: clamp(0.9rem, 1.5vw, 1.1rem);
             letter-spacing: 0.09em;
-            color: rgba(248, 252, 255, 0.78);
-            background: rgba(8, 10, 15, 0.55);
-            border: 1px solid rgba(255, 255, 255, 0.28);
+            color: #ffffff;
+            background: rgba(8, 10, 15, 0.90);
+            border: 1px solid rgba(160, 130, 255, 0.65);
             border-radius: 12px;
-            padding: 0.7rem 0.9rem;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-            backdrop-filter: blur(4px);
+            padding: 0.8rem 1rem;
+            box-shadow: 0 0 20px rgba(160, 130, 255, 0.25);
             user-select: none;
             opacity: 0;
             pointer-events: none;
-            transition: opacity 0.2s ease;
+            transition: opacity 0.15s ease;
         }
 
-        .binary-hotspot:hover + .binary-exit {
+        .binary-exit.discovered {
             opacity: 1;
         }
 
@@ -102,82 +111,208 @@
 }
 
 <section class="room14-shell">
-    <h1 class="room14-title text-center mb-3">@ViewData["Title"]</h1>
-    
-    <form asp-action="Room14" method="post" class="needs-validation">
+
+    <h1 class="room14-title text-center mb-3">
+        @ViewData["Title"]
+    </h1>
+
+    <p class="room14-hint text-center">
+        No todo lo que se oculta es invisible.
+        Busca entre las sombras antes de que la pista cambie de lugar.
+    </p>
+
+    <form asp-action="Room14"
+          method="post"
+          class="needs-validation">
+
         @Html.AntiForgeryToken()
-        <label for="x" class="form-label">Answer</label>
-        <input id="x" name="x" type="text" class="room14-input" autocomplete="off" required />
-        <button type="submit" class="room14-btn">Submit</button>
+
+        <label for="x" class="form-label">
+            Answer
+        </label>
+
+        <input id="x"
+               name="x"
+               type="text"
+               class="room14-input"
+               autocomplete="off"
+               required />
+
+        <button type="submit" class="room14-btn">
+            Submit
+        </button>
+
     </form>
+
 </section>
 
-<div id="binaryHotspot" class="binary-hotspot" aria-label="Hidden binary hint hotspot"></div>
-<div id="binaryExit" class="binary-exit" aria-label="Hidden binary hint">
+<div id="binaryHotspot"
+     class="binary-hotspot"
+     aria-hidden="true">
+</div>
+
+<div id="binaryExit"
+     class="binary-exit"
+     aria-label="Hidden binary hint">
+
     01000101 01011000 01001001 01010100
+
 </div>
 
 @section Scripts {
     <script>
         (() => {
-            setTimeout(() => window.location.reload(), 30000);
 
-            const hotspot = document.getElementById("binaryHotspot");
-            const binaryExit = document.getElementById("binaryExit");
-            const shell = document.querySelector(".room14-shell");
-            if (!hotspot || !binaryExit || !shell) return;
+            const hotspot =
+                document.getElementById("binaryHotspot");
 
-            const margin = 18;
-            const maxX = Math.max(margin, window.innerWidth - hotspot.offsetWidth - margin);
-            const maxY = Math.max(margin, window.innerHeight - hotspot.offsetHeight - margin);
-            const shellRect = shell.getBoundingClientRect();
-            const guard = 8;
-            const blockedRect = {
-                left: shellRect.left - guard,
-                right: shellRect.right + guard,
-                top: shellRect.top - guard,
-                bottom: shellRect.bottom + guard
-            };
+            const binaryExit =
+                document.getElementById("binaryExit");
 
-            const intersectsBlockedArea = (x, y) => {
-                const hLeft = x;
-                const hRight = x + hotspot.offsetWidth;
-                const hTop = y;
-                const hBottom = y + hotspot.offsetHeight;
-                return !(hRight < blockedRect.left || hLeft > blockedRect.right || hBottom < blockedRect.top || hTop > blockedRect.bottom);
-            };
+            const shell =
+                document.querySelector(".room14-shell");
 
-            let randomX = margin;
-            let randomY = margin;
-            let placed = false;
-            for (let i = 0; i < 200; i++) {
-                const testX = Math.floor(Math.random() * (maxX - margin + 1)) + margin;
-                const testY = Math.floor(Math.random() * (maxY - margin + 1)) + margin;
-                if (!intersectsBlockedArea(testX, testY)) {
-                    randomX = testX;
-                    randomY = testY;
-                    placed = true;
-                    break;
+            if (!hotspot || !binaryExit || !shell)
+                return;
+
+            let centerX = 0;
+            let centerY = 0;
+
+            let mouseX = 0;
+            let mouseY = 0;
+            let mouseActive = false;
+
+            // Actualizar la visibilidad según el cursor.
+            function updateVisibility() {
+
+                if (!mouseActive) {
+                    hotspot.style.opacity = "0";
+                    binaryExit.classList.remove("discovered");
+                    return;
+                }
+
+                const distance = Math.hypot(
+                    mouseX - centerX,
+                    mouseY - centerY
+                );
+
+                // Mantener un resplandor mínimo visible.
+const visibility = Math.max(
+    0.06,
+    1 - distance / 350
+);
+
+                hotspot.style.opacity = String(visibility);
+
+                // Revelar el código al encontrar el círculo.
+                if (distance <= 45) {
+                    binaryExit.classList.add("discovered");
+                } else {
+                    binaryExit.classList.remove("discovered");
                 }
             }
 
-            if (!placed) {
-                randomX = margin;
-                randomY = Math.max(margin, blockedRect.top - hotspot.offsetHeight - margin);
+            // Cambiar la ubicación del círculo.
+            function moveHint() {
+
+                const margin = 20;
+                const size = hotspot.offsetWidth;
+                const rect = shell.getBoundingClientRect();
+
+                const maxX = Math.max(
+                    margin,
+                    window.innerWidth - size - margin
+                );
+
+                const maxY = Math.max(
+                    margin,
+                    window.innerHeight - size - margin
+                );
+
+                let positionX = margin;
+                let positionY = maxY;
+
+                // Buscar una posición fuera del formulario.
+                for (let i = 0; i < 300; i++) {
+
+                    const x = margin +
+                        Math.random() * (maxX - margin);
+
+                    const y = margin +
+                        Math.random() * (maxY - margin);
+
+                    const overlaps =
+                        x < rect.right + 15 &&
+                        x + size > rect.left - 15 &&
+                        y < rect.bottom + 15 &&
+                        y + size > rect.top - 15;
+
+                    const newCenterX = x + size / 2;
+                    const newCenterY = y + size / 2;
+
+                    const previousDistance = Math.hypot(
+                        newCenterX - centerX,
+                        newCenterY - centerY
+                    );
+
+                    const cursorDistance = Math.hypot(
+                        newCenterX - mouseX,
+                        newCenterY - mouseY
+                    );
+
+                    if (!overlaps &&
+                        previousDistance > 120 &&
+                        (!mouseActive || cursorDistance > 80)) {
+
+                        positionX = x;
+                        positionY = y;
+                        break;
+                    }
+                }
+
+                hotspot.style.left = `${positionX}px`;
+                hotspot.style.top = `${positionY}px`;
+
+                centerX = positionX + size / 2;
+                centerY = positionY + size / 2;
+
+                binaryExit.classList.remove("discovered");
+
+                updateVisibility();
             }
 
-            hotspot.style.left = `${randomX}px`;
-            hotspot.style.top = `${randomY}px`;
+            // Detectar el movimiento del cursor.
+            document.addEventListener("mousemove", (event) => {
 
-            const panelMargin = 24;
-            const panelMaxX = Math.max(panelMargin, window.innerWidth - binaryExit.offsetWidth - panelMargin);
-            const panelMaxY = Math.max(panelMargin, window.innerHeight - binaryExit.offsetHeight - panelMargin);
-            const panelX = Math.floor(Math.random() * (panelMaxX - panelMargin + 1)) + panelMargin;
-            const panelY = Math.floor(Math.random() * (panelMaxY - panelMargin + 1)) + panelMargin;
+                mouseActive = true;
 
-            binaryExit.style.left = `${panelX}px`;
-            binaryExit.style.top = `${panelY}px`;
+                mouseX = event.clientX;
+                mouseY = event.clientY;
+
+                updateVisibility();
+            });
+
+            // Ocultar cuando el cursor salga de la ventana.
+            document.documentElement.addEventListener(
+                "mouseleave", () => {
+
+                    mouseActive = false;
+
+                    hotspot.style.opacity = "0";
+
+                    binaryExit.classList.remove("discovered");
+                }
+            );
+
+            // Generar la primera ubicación.
+            moveHint();
+
+            // Cambiar de posición cada 10 segundos.
+            setInterval(moveHint, 10000);
+
+            // Ajustar la posición al cambiar la ventana.
+            window.addEventListener("resize", moveHint);
+
         })();
     </script>
 }
-

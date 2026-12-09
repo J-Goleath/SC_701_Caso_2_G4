@@ -26,7 +26,7 @@ public interface IRoomsBusiness
     Task<bool> SolutionRoom12Async(string code);
     Task<bool> SolutionRoom13Async(string code);
     Task<bool> SolutionRoom14Async(string code);
-    Task<bool> CanExitTheRoomsAsync();
+    Task<bool> CanExitTheRoomsAsync(string? boardOrder);
 }
 
 public class RoomsBusiness(
@@ -318,10 +318,24 @@ public class RoomsBusiness(
         return true; // Placeholder logic
     }
 
-    public async Task<bool> SolutionRoom12Async(string code)
+    public Task<bool> SolutionRoom12Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        if (string.IsNullOrWhiteSpace(code))
+            return Task.FromResult(false);
+
+        string[] packets =
+        {
+        "11000000",
+        "10110010",
+        "00110010",
+        "00101110"
+    };
+
+        var result = string.Join(".",
+            packets.Select(packet => Convert.ToInt32(packet, 2)));
+
+        return Task.FromResult(
+            HashAndCompare(code.Trim(), result));
     }
 
     public async Task<bool> SolutionRoom13Async(string code)
@@ -330,14 +344,47 @@ public class RoomsBusiness(
         return true; // Placeholder logic
     }
 
-    public async Task<bool> SolutionRoom14Async(string code)
+ 
+    public Task<bool> SolutionRoom14Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        if (string.IsNullOrWhiteSpace(code))
+            return Task.FromResult(false);
+
+        string[] binaries =
+        {
+        "01000101",
+        "01011000",
+        "01001001",
+        "01010100"
+    };
+
+        var result = new string(
+            binaries.Select(binary =>
+                (char)Convert.ToInt32(binary, 2))
+            .ToArray());
+
+        return Task.FromResult(
+    HashAndCompare(code.Trim().ToUpperInvariant(), result));
     }
 
-    public async Task<bool> CanExitTheRoomsAsync()
+    public async Task<bool> CanExitTheRoomsAsync(string? boardOrder)
     {
+        if (string.IsNullOrWhiteSpace(boardOrder))
+            return false;
+
+        var positions = boardOrder.Split(',');
+
+        if (positions.Length != 16)
+            return false;
+
+        for (int i = 0; i < positions.Length; i++)
+        {
+            if (!int.TryParse(positions[i], out int tileId))
+                return false;
+
+            if (tileId != i + 1)
+                return false;
+        }
         // Same 15-puzzle payload as Views/Rooms/Room15.cshtml (id + Caesar glyph + binary).
         var tiles = new (int Id, char Sig, string Enc)[]
         {
