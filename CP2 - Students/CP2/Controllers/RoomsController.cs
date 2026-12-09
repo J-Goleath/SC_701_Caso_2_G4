@@ -482,13 +482,8 @@ namespace CP2.Controllers
 
         #region Room 15
         [HttpGet]
-        [HttpGet]
         public async Task<IActionResult> Room15()
         {
-#if DEBUG
-            UnlockNextRoom(15);
-#endif
-
             if (!IsRoomUnlocked(15))
             {
                 return RedirectToCurrentUnlockedRoom();
