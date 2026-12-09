@@ -500,7 +500,7 @@ namespace CP2.Controllers
             if (AmIAdmin(room: 15, unlockRoom: 15, out ActionResult result))
                 return View("Exit");
 
-            var isSolved = await roomsBusiness.CanExitTheRoomsAsync();
+            var isSolved = await roomsBusiness.CanExitTheRoomsAsync(x);
             MarkRoomAsSolved(15, isSolved);
             if (isSolved)
             {
