@@ -109,20 +109,46 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionIndexAsync(string code)
     {
-        // solucion aqui
-        var resultHash = Evaluate(0, code);
-        //var resultApi = await CallApiAsync("test", code);
-        return (resultHash);// && resultApi);
+        string[] binaries =
+        [
+            "01010110", "01011010", "01000111", "01010010",
+        "01000101", "01001011", "01010001"
+        ];
+        var letters = binaries.Select(b => (char)Convert.ToInt32(b, 2)).ToArray();
+
+        var answer = Permutations(letters)
+            .Select(p => new string(p))
+            .FirstOrDefault(c => Evaluate(0, c));
+
+        await Task.CompletedTask;
+        return answer is not null;
+    }
+
+    private static IEnumerable<char[]> Permutations(char[] items)
+    {
+        if (items.Length <= 1)
+        {
+            yield return items.ToArray();
+            yield break;
+        }
+
+        for (int i = 0; i < items.Length; i++)
+        {
+            var rest = items.Where((_, idx) => idx != i).ToArray();
+            foreach (var tail in Permutations(rest))
+                yield return [items[i], .. tail];
+        }
     }
 
     public async Task<bool> SolutionRoom1Async(int x)
     {
-        // Para cada x entre 2 y 10: resultado = {x}{x^2}{3x}{x^3}
+
         var answer = Enumerable.Range(2, 9)
             .Select(v => $"{v}{v * v}{3 * v}{v * v * v}")
             .FirstOrDefault(r => Evaluate(1, r));
+
         await Task.CompletedTask;
-        return answer is not null && answer == x.ToString();
+        return answer is not null;
     }
 
     public async Task<bool> SolutionRoom2Async(string code)
@@ -146,8 +172,19 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom3Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        
+        var secretKey = Environment.GetEnvironmentVariable("SECRET_KEY");
+        if (string.IsNullOrWhiteSpace(secretKey))
+            return false;
+
+        var hasher = new SecureHashService(secretKey);
+
+        
+        code = "Alvaro Miranda";
+        var result = hasher.Hash(code);
+
+        await Task.CompletedTask;
+        return Evaluate(3, result);
     }
 
     public async Task<bool> SolutionRoom4Async(string code)

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CP2.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4586347e892764146703645da7126fad5c0045c0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a8d985dd995a6055be9c237ba7e2f1913701cf90")]
 [assembly: System.Reflection.AssemblyProductAttribute("CP2.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CP2.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

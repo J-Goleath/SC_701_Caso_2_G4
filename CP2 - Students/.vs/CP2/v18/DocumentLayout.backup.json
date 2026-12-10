@@ -3,28 +3,28 @@
   "WorkspaceRootPath": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2\\controllers\\controllerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|solutionrelative:cp2\\controllers\\controllerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2\\views\\rooms\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|solutionrelative:cp2\\views\\rooms\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{013B07FF-19DE-4A53-B996-4158E64223EA}|CP2.Core\\CP2.Core.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2.core\\roomsbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{013B07FF-19DE-4A53-B996-4158E64223EA}|CP2.Core\\CP2.Core.csproj|solutionrelative:cp2.core\\roomsbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|solutionrelative:cp2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{013B07FF-19DE-4A53-B996-4158E64223EA}|CP2.Core\\CP2.Core.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2.core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{013B07FF-19DE-4A53-B996-4158E64223EA}|CP2.Core\\CP2.Core.csproj|solutionrelative:cp2.core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|solutionrelative:cp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{013B07FF-19DE-4A53-B996-4158E64223EA}|CP2.Core\\CP2.Core.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2.core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{013B07FF-19DE-4A53-B996-4158E64223EA}|CP2.Core\\CP2.Core.csproj|solutionrelative:cp2.core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2\\views\\rooms\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|solutionrelative:cp2\\views\\rooms\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2\\controllers\\controllerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|solutionrelative:cp2\\controllers\\controllerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|d:\\repos\\sc_701_caso_2_g4\\cp2 - students\\cp2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{459B01BB-054E-498B-9616-A470F17A726A}|CP2\\CP2.csproj|solutionrelative:cp2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,20 +58,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2\\Views\\Rooms\\Index.cshtml",
               "RelativeDocumentMoniker": "CP2\\Views\\Rooms\\Index.cshtml",
               "ToolTip": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2\\Views\\Rooms\\Index.cshtml",
               "RelativeToolTip": "CP2\\Views\\Rooms\\Index.cshtml",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAADwAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-06T22:41:57.213Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "ControllerBase.cs",
               "DocumentMoniker": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2\\Controllers\\ControllerBase.cs",
               "RelativeDocumentMoniker": "CP2\\Controllers\\ControllerBase.cs",
@@ -80,24 +81,25 @@
               "ViewState": "AgIAAC8AAAAAAAAAAAAswD8AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T22:39:24.122Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "RoomsBusiness.cs",
               "DocumentMoniker": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Core\\RoomsBusiness.cs",
               "RelativeDocumentMoniker": "CP2.Core\\RoomsBusiness.cs",
               "ToolTip": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Core\\RoomsBusiness.cs",
               "RelativeToolTip": "CP2.Core\\RoomsBusiness.cs",
-              "ViewState": "AgIAAI8AAAAAAAAAAAAQwJMAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAuwHcAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T22:35:32.947Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Login.cshtml",
               "DocumentMoniker": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2\\Views\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "CP2\\Views\\Account\\Login.cshtml",
@@ -106,23 +108,25 @@
               "ViewState": "AgIAABYAAAAAAAAAAAAwwDEAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-03T01:42:22.062Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Core\\appsettings.json",
               "RelativeDocumentMoniker": "CP2.Core\\appsettings.json",
               "ToolTip": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2.Core\\appsettings.json",
               "RelativeToolTip": "CP2.Core\\appsettings.json",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAwwCIAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBAAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-03T01:15:52.426Z"
+              "WhenOpened": "2026-12-03T01:15:52.426Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Repos\\SC_701_Caso_2_G4\\CP2 - Students\\CP2\\appsettings.json",
               "RelativeDocumentMoniker": "CP2\\appsettings.json",
@@ -130,7 +134,9 @@
               "RelativeToolTip": "CP2\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-03T01:15:52.441Z"
+              "WhenOpened": "2026-12-03T01:15:52.441Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         },

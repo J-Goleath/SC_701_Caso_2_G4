@@ -60,3 +60,4 @@ D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.pdb
 D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.genruntimeconfig.cache
 D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\ref\CP2.Data.dll
 D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\obj\Debug\net9.0\CP2.Data.csproj.Up2Date
+D:\Repos\SC_701_Caso_2_G4\CP2 - Students\CP2.Data\bin\Debug\net9.0\CP2.Data.runtimeconfig.dev.json
