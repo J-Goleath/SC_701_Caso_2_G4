@@ -23,7 +23,7 @@ public interface IRoomsBusiness
     Task<bool> SolutionRoom8Async();
     Task<bool> SolutionRoom9Async(string code);
     Task<bool> SolutionRoom10Async(string code);
-    Task<bool> SolutionRoom11Async(string code);
+    Task<bool> SolutionRoom11Async(string code, string? orderedPieces);
     Task<bool> SolutionRoom12Async(string code);
     Task<bool> SolutionRoom13Async(string code);
     Task<bool> SolutionRoom14Async(string code);
@@ -334,16 +334,82 @@ public class RoomsBusiness(
         return resultHash;
     }
 
-    public async Task<bool> SolutionRoom10Async(string code)
+    public Task<bool> SolutionRoom10Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        if (string.IsNullOrWhiteSpace(code))
+            return Task.FromResult(false);
+
+        return Task.FromResult(
+            Evaluate(11, code.Trim()));
     }
 
-    public async Task<bool> SolutionRoom11Async(string code)
+    public async Task<bool> SolutionRoom11Async(
+    string code, string? orderedPieces)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        if (string.IsNullOrWhiteSpace(code) ||
+            string.IsNullOrWhiteSpace(orderedPieces))
+        {
+            return false;
+        }
+
+        string[] expectedPieces =
+        {
+        "https://",
+        "jsonplaceholder",
+        ".typicode",
+        ".com",
+        "/posts",
+        "/100"
+    };
+
+        var pieces = orderedPieces.Split('|');
+
+        if (!pieces.SequenceEqual(expectedPieces))
+            return false;
+
+        string url = string.Concat(pieces);
+
+        try
+        {
+            using var client = new System.Net.Http.HttpClient(
+                new System.Net.Http.HttpClientHandler
+                {
+                    AllowAutoRedirect = false
+                });
+
+            client.Timeout = TimeSpan.FromSeconds(15);
+
+            using var response = await client.GetAsync(url);
+
+            if (!response.IsSuccessStatusCode)
+                return false;
+
+            var json = await response.Content.ReadAsStringAsync();
+
+            using var document =
+                System.Text.Json.JsonDocument.Parse(json);
+
+            if (!document.RootElement.TryGetProperty(
+                "title", out var title))
+            {
+                return false;
+            }
+
+            var expectedTitle = title.GetString();
+
+            if (string.IsNullOrWhiteSpace(expectedTitle))
+                return false;
+
+            var answer = code.Trim().ToLowerInvariant();
+            var expected = expectedTitle.Trim().ToLowerInvariant();
+
+            return HashAndCompare(answer, expected)
+                && Evaluate(12, expected);
+        }
+        catch (Exception)
+        {
+            return false;
+        }
     }
 
     public Task<bool> SolutionRoom12Async(string code)
@@ -368,11 +434,48 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom13Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        if (string.IsNullOrWhiteSpace(code))
+            return false;
+
+        try
+        {
+            using var client = new System.Net.Http.HttpClient();
+            client.Timeout = TimeSpan.FromSeconds(15);
+
+            var response = await client.GetStringAsync(
+                "https://localhost:7149/SecretApi");
+
+            var encrypted = System.Text.RegularExpressions.Regex.Match(
+                response, @"Encrypted:\s*([A-Z]+)");
+
+            var shift = System.Text.RegularExpressions.Regex.Match(
+                response, @"Decrypt Key:\s*Shift\s*-(\d+)");
+
+            if (!encrypted.Success || !shift.Success)
+                return false;
+
+            if (!int.TryParse(shift.Groups[1].Value, out int key))
+                return false;
+
+            var result = new string(
+                encrypted.Groups[1].Value
+                    .Select(c => (char)(
+                        'A' + (c - 'A' - key % 26 + 26) % 26))
+                    .ToArray()
+            ).ToLowerInvariant();
+
+            var answer = code.Trim().ToLowerInvariant();
+
+            return HashAndCompare(answer, result)
+                && Evaluate(14, result);
+        }
+        catch (Exception)
+        {
+            return false;
+        }
     }
 
- 
+
     public Task<bool> SolutionRoom14Async(string code)
     {
         if (string.IsNullOrWhiteSpace(code))

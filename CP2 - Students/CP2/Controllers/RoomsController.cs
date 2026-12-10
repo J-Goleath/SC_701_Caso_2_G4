@@ -324,6 +324,7 @@ namespace CP2.Controllers
         [HttpGet]
         public async Task<IActionResult> Room10()
         {
+
             if (!IsRoomUnlocked(10))
             {
                 return RedirectToCurrentUnlockedRoom();
@@ -367,18 +368,27 @@ namespace CP2.Controllers
 
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Room11(string x)
+        public async Task<IActionResult> Room11(
+    string x, string? orderedPieces)
         {
-            if (AmIAdmin(room: 11, unlockRoom: 12, out ActionResult result))
+            if (AmIAdmin(room: 11, unlockRoom: 12,
+                out ActionResult result))
+            {
                 return RedirectToAction("Room12");
+            }
 
-            var isSolved = await roomsBusiness.SolutionRoom11Async(x);
+            var isSolved = await roomsBusiness
+                .SolutionRoom11Async(x, orderedPieces);
+
             if (isSolved)
             {
                 MarkRoomAsSolved(11, isSolved);
                 UnlockNextRoom(12);
+
                 return RedirectToAction("Room12");
             }
+
+            ViewBag.PuzzleFailed = true;
 
             return View();
         }
@@ -436,13 +446,19 @@ namespace CP2.Controllers
             if (AmIAdmin(room: 13, unlockRoom: 14, out ActionResult result))
                 return RedirectToAction("Room14");
 
+            if (!IsRoomUnlocked(13))
+                return RedirectToCurrentUnlockedRoom();
+
             var isSolved = await roomsBusiness.SolutionRoom13Async(x);
+
             if (isSolved)
             {
                 MarkRoomAsSolved(13, isSolved);
                 UnlockNextRoom(14);
                 return RedirectToAction("Room14");
             }
+
+            ViewBag.PuzzleFailed = true;
 
             return View();
         }
