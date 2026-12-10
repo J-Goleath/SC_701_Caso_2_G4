@@ -6,24 +6,26 @@
 @section Styles {
     <style>
         body {
-            background: radial-gradient(circle at 20% 10%, #0f0f16, #050509 55%, #020205);
+            background-image: url("/imgs/room11.jpg");
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
             color: #f5f5ff;
         }
 
         .room11-wrap {
             width: min(960px, 94vw);
-            margin: 2rem auto;
+            margin: 200px auto 2rem;
             padding: 1.5rem;
             border-radius: 16px;
             background: rgba(7, 7, 12, 0.85);
             border: 1px solid rgba(255, 255, 255, 0.12);
             box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65);
-            margin-top: 200px;
         }
 
         .room11-hint {
             letter-spacing: 0.08em;
-            text-transform: uppercase;
             color: rgba(255, 255, 255, 0.7);
             margin-bottom: 1rem;
             font-size: 0.8rem;
@@ -31,7 +33,7 @@
 
         .piece-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
             gap: 0.7rem;
             margin-bottom: 1.2rem;
         }
@@ -46,20 +48,26 @@
             text-align: center;
             user-select: none;
             cursor: grab;
+            overflow-wrap: anywhere;
         }
 
-        .url-piece.dragging {
-            opacity: 0.45;
-            border-style: solid;
-        }
+            .url-piece:hover {
+                border-color: #99b0ff;
+            }
 
-        .url-piece.drop-target {
-            border-color: #99b0ff;
-            background: rgba(153, 176, 255, 0.1);
-        }
+            .url-piece.dragging {
+                opacity: 0.45;
+                border-style: solid;
+            }
+
+            .url-piece.drop-target {
+                border-color: #99b0ff;
+                background: rgba(153, 176, 255, 0.1);
+            }
 
         .room11-actions {
             display: flex;
+            flex-wrap: wrap;
             gap: 0.7rem;
             margin-bottom: 1rem;
         }
@@ -76,6 +84,28 @@
             cursor: pointer;
         }
 
+            .room11-action:hover {
+                background: rgba(153, 176, 255, 0.15);
+            }
+
+            .room11-action:disabled {
+                opacity: 0.4;
+                cursor: not-allowed;
+            }
+
+        .room11-url {
+            width: 100%;
+            border-radius: 10px;
+            border: 1px dashed rgba(255, 255, 255, 0.25);
+            background: rgba(255, 255, 255, 0.04);
+            color: #9fd1ff;
+            padding: 0.8rem;
+            font-family: Consolas, monospace;
+            overflow-wrap: anywhere;
+            min-height: 46px;
+            margin-bottom: 1rem;
+        }
+
         .room11-input {
             width: 100%;
             border-radius: 10px;
@@ -86,11 +116,11 @@
             padding: 0.6rem 0.9rem;
         }
 
-        .room11-input:focus {
-            outline: none;
-            border-color: rgba(153, 176, 255, 0.8);
-            box-shadow: 0 0 0 0.16rem rgba(153, 176, 255, 0.2);
-        }
+            .room11-input:focus {
+                outline: none;
+                border-color: rgba(153, 176, 255, 0.8);
+                box-shadow: 0 0 0 0.16rem rgba(153, 176, 255, 0.2);
+            }
 
         .room11-submit {
             margin-top: 1rem;
@@ -103,104 +133,365 @@
             letter-spacing: 0.12em;
             text-transform: uppercase;
         }
+
+            .room11-submit:disabled {
+                opacity: 0.4;
+                cursor: not-allowed;
+            }
+
+        .room11-status {
+            color: #9fd1ff;
+            font-size: 0.85rem;
+            min-height: 20px;
+            margin-bottom: 1rem;
+        }
+
+        .room11-error {
+            color: #ff9999;
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 0.85rem;
+        }
     </style>
 }
 
-<h1 class="card-title text-center mb-4 spooky-white">@ViewData["Title"]</h1>
+<h1 class="card-title text-center mb-4 spooky-white">
+    @ViewData["Title"]
+</h1>
 
 <section class="room11-wrap">
 
+    <p class="room11-hint">
+        Tip &#x1F4A1;: Every piece has its place.
+    </p>
+
     <div id="pieceGrid" class="piece-grid">
+
         <div class="url-piece" draggable="true">/100</div>
+
         <div class="url-piece" draggable="true">.com</div>
+
         <div class="url-piece" draggable="true">jsonplaceholder</div>
+
         <div class="url-piece" draggable="true">https://</div>
+
         <div class="url-piece" draggable="true">/posts</div>
+
         <div class="url-piece" draggable="true">.typicode</div>
+
     </div>
 
     <div class="room11-actions">
-        <button id="applyOrderBtn" class="room11-action" type="button">Apply Order</button>
+
+        <button id="applyOrderBtn"
+                class="room11-action"
+                type="button">
+            Apply Order
+        </button>
+
+        <button id="openUrlBtn"
+                class="room11-action"
+                type="button"
+                disabled>
+            Open URL
+        </button>
+
     </div>
 
-    <form asp-action="Room11" method="post" class="needs-validation">
-        @Html.AntiForgeryToken()
-        <label for="x" class="form-label">olutit le  esergni</label>
-        <input id="x" name="x" placeholder="'(eltit)' olutit le av iuqa" type="text" class="room11-input" autocomplete="off" required />
-        <button type="submit" class="room11-submit">Beat Me</button>
-    </form>
-</section>
+    <div id="urlPreview" class="room11-url">
+        ...
+    </div>
 
-section Styles {
-<style>
-    body {
-        background-image: url("/imgs/room11.jpg");
-        background-size: cover;
-        background-position: center center;
-        background-repeat: no-repeat;
-        background-attachment: fixed;
+    <p id="room11Status" class="room11-status"></p>
+
+    <form asp-action="Room11"
+          method="post"
+          id="room11Form">
+
+        @Html.AntiForgeryToken()
+
+        <input type="hidden"
+               id="orderedPieces"
+               name="orderedPieces" />
+
+        <label for="x" class="form-label">
+            olutit le esergni
+        </label>
+
+        <input id="x"
+               name="x"
+               placeholder="'(eltit)' olutit le va iuqa"
+               type="text"
+               class="room11-input"
+               autocomplete="off"
+               required />
+
+        <button type="submit"
+                id="submitButton"
+                class="room11-submit"
+                disabled>
+            Beat Me
+        </button>
+
+    </form>
+
+    @if (ViewBag.PuzzleFailed is true)
+    {
+        <p class="room11-error">
+            Still locked. Check the order and the answer.
+        </p>
     }
-</style>
-}
+
+</section>
 
 @section Scripts {
     <script>
         (() => {
-            const pieceGrid = document.getElementById("pieceGrid");
-            const input = document.getElementById("x");
-            const applyOrderBtn = document.getElementById("applyOrderBtn");
-            if (!pieceGrid || !input || !applyOrderBtn) return;
+
+            const pieceGrid =
+                document.getElementById("pieceGrid");
+
+            const input =
+                document.getElementById("x");
+
+            const applyOrderBtn =
+                document.getElementById("applyOrderBtn");
+
+            const openUrlBtn =
+                document.getElementById("openUrlBtn");
+
+            const urlPreview =
+                document.getElementById("urlPreview");
+
+            const orderedPieces =
+                document.getElementById("orderedPieces");
+
+            const submitButton =
+                document.getElementById("submitButton");
+
+            const status =
+                document.getElementById("room11Status");
+
+            const form =
+                document.getElementById("room11Form");
 
             let draggingPiece = null;
+            let appliedUrl = null;
 
-            const pieces = () => Array.from(pieceGrid.querySelectorAll(".url-piece"));
+            const pieces = () =>
+                Array.from(
+                    pieceGrid.querySelectorAll(".url-piece")
+                );
+
+            const getPieceValues = () =>
+                pieces().map(
+                    p => p.textContent.trim()
+                );
 
             const clearDropTargets = () => {
-                pieces().forEach(p => p.classList.remove("drop-target"));
+                pieces().forEach(
+                    p => p.classList.remove("drop-target")
+                );
             };
 
-            const buildUrlFromOrder = () => pieces().map(p => p.textContent.trim()).join("");
+            // Invalidar el orden anterior si se mueve una ficha.
+            function resetOrder() {
 
-            const wirePiece = (piece) => {
-                piece.addEventListener("dragstart", () => {
-                    draggingPiece = piece;
-                    piece.classList.add("dragging");
-                });
+                appliedUrl = null;
+                orderedPieces.value = "";
 
-                piece.addEventListener("dragend", () => {
-                    piece.classList.remove("dragging");
-                    clearDropTargets();
-                    draggingPiece = null;
-                });
+                openUrlBtn.disabled = true;
+                submitButton.disabled = true;
 
-                piece.addEventListener("dragover", (event) => {
-                    event.preventDefault();
-                    if (!draggingPiece || draggingPiece === piece) return;
-                    clearDropTargets();
-                    piece.classList.add("drop-target");
-                });
+                urlPreview.textContent = "...";
 
-                piece.addEventListener("drop", (event) => {
-                    event.preventDefault();
-                    if (!draggingPiece || draggingPiece === piece) return;
-                    piece.classList.remove("drop-target");
+                status.textContent = "";
+            }
 
-                    const rect = piece.getBoundingClientRect();
-                    const insertAfter = event.clientX > rect.left + rect.width / 2;
-                    if (insertAfter) {
-                        piece.after(draggingPiece);
-                    } else {
-                        piece.before(draggingPiece);
+            // Configurar el desplazamiento de las fichas.
+            function wirePiece(piece) {
+
+                piece.addEventListener(
+                    "dragstart",
+                    event => {
+
+                        draggingPiece = piece;
+
+                        piece.classList.add("dragging");
+
+                        event.dataTransfer.effectAllowed =
+                            "move";
+
+                        event.dataTransfer.setData(
+                            "text/plain",
+                            piece.textContent.trim()
+                        );
                     }
-                });
-            };
+                );
+
+                piece.addEventListener(
+                    "dragend",
+                    () => {
+
+                        piece.classList.remove("dragging");
+
+                        clearDropTargets();
+
+                        draggingPiece = null;
+                    }
+                );
+
+                piece.addEventListener(
+                    "dragover",
+                    event => {
+
+                        event.preventDefault();
+
+                        if (!draggingPiece ||
+                            draggingPiece === piece)
+                            return;
+
+                        clearDropTargets();
+
+                        piece.classList.add("drop-target");
+                    }
+                );
+
+                piece.addEventListener(
+                    "drop",
+                    event => {
+
+                        event.preventDefault();
+
+                        if (!draggingPiece ||
+                            draggingPiece === piece)
+                            return;
+
+                        piece.classList.remove("drop-target");
+
+                        const rect =
+                            piece.getBoundingClientRect();
+
+                        const insertAfter =
+                            event.clientX >
+                            rect.left + rect.width / 2;
+
+                        if (insertAfter) {
+
+                            piece.after(draggingPiece);
+
+                        } else {
+
+                            piece.before(draggingPiece);
+                        }
+
+                        resetOrder();
+                    }
+                );
+            }
 
             pieces().forEach(wirePiece);
 
-            applyOrderBtn.addEventListener("click", () => {
-                input.value = buildUrlFromOrder();
-                input.focus();
-            });
+            // Construir la URL a partir del orden seleccionado.
+            applyOrderBtn.addEventListener(
+                "click",
+                () => {
+
+                    const values = getPieceValues();
+
+                    const candidate = values.join("");
+
+                    urlPreview.textContent = candidate;
+
+                    try {
+
+                        const parsedUrl =
+                            new URL(candidate);
+
+                        // Permitir únicamente la API del acertijo.
+                        if (
+                            parsedUrl.protocol !== "https:" ||
+                            parsedUrl.hostname !==
+                            "jsonplaceholder.typicode.com" ||
+                            parsedUrl.port !== "" ||
+                            parsedUrl.username !== "" ||
+                            parsedUrl.password !== "" ||
+                            parsedUrl.pathname !== "/posts/100" ||
+                            parsedUrl.search !== "" ||
+                            parsedUrl.hash !== ""
+                        ) {
+
+                            throw new Error();
+                        }
+
+                        appliedUrl = parsedUrl.href;
+
+                        orderedPieces.value =
+                            values.join("|");
+
+                        openUrlBtn.disabled = false;
+
+                        submitButton.disabled = false;
+
+                        status.textContent =
+                            "Connection established. Find the title.";
+
+                        status.style.color = "#9bd9b6";
+
+                        input.focus();
+
+                    } catch {
+
+                        appliedUrl = null;
+
+                        orderedPieces.value = "";
+
+                        openUrlBtn.disabled = true;
+
+                        submitButton.disabled = true;
+
+                        status.textContent =
+                            "Invalid URL. Check the order.";
+
+                        status.style.color = "#ff9999";
+                    }
+                }
+            );
+
+            // Abrir la API en una pestaña independiente.
+            openUrlBtn.addEventListener(
+                "click",
+                () => {
+
+                    if (!appliedUrl)
+                        return;
+
+                    window.open(
+                        appliedUrl,
+                        "_blank",
+                        "noopener,noreferrer"
+                    );
+                }
+            );
+
+            // Enviar el orden junto con la respuesta.
+            form.addEventListener(
+                "submit",
+                event => {
+
+                    if (!appliedUrl ||
+                        !orderedPieces.value) {
+
+                        event.preventDefault();
+
+                        status.textContent =
+                            "Apply the correct order first.";
+
+                        status.style.color = "#ff9999";
+                    }
+                }
+            );
+
         })();
     </script>
 }
