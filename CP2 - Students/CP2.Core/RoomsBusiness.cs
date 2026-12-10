@@ -1,5 +1,6 @@
 using CP2.Architecture;
 using CP2.Architecture.Providers;
+using CP2.COR;
 using CP2.Data.Global;
 using CP2.Data.Models;
 using Microsoft.EntityFrameworkCore;
@@ -273,8 +274,22 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom6Async(int num)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        // 1. Armar la cadena
+        IValueService service = new ValueService();
+        var multiplyA = new MultiplyAHandler(service);
+        multiplyA
+            .SetNext(new MultiplyBHandler(service))
+            .SetNext(new MultiplyCHandler(service))
+            .SetNext(new FinalComparisonHandler(service));
+
+        // 2. Ejecutar con el valor inicial
+        double initialValue = 1;
+        double result = multiplyA.Handle(initialValue);
+
+        // 3. Validar
+        var resultHash = Evaluate(6, num.ToString());
+        await Task.CompletedTask;
+        return resultHash && num == result;
     }
 
     public async Task<bool> SolutionRoom7Async(string code)
@@ -296,14 +311,27 @@ public class RoomsBusiness(
 
     public async Task<bool> SolutionRoom8Async()
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        int[] arr = new int[] { 3, 3, 6, 22, 9, 7, 1, 6, 4, 9, 3, 6, 4, 1, 1, 2, 4, 22, 22, 7, 7, 9 };
+
+        // 1. Contar bits: ones = vistos 1 vez, twos = vistos 2 veces
+        int ones = 0, twos = 0;
+        foreach (int n in arr)
+        {
+            ones = (ones ^ n) & ~twos;
+            twos = (twos ^ n) & ~ones;
+        }
+
+        // 2. Validar
+        var resultHash = Evaluate(8, ones.ToString());
+        await Task.CompletedTask;
+        return resultHash;
     }
 
     public async Task<bool> SolutionRoom9Async(string code)
     {
-        // solucion aqui
-        return true; // Placeholder logic
+        var resultHash = Evaluate(9, (code ?? string.Empty).Trim());
+        await Task.CompletedTask;
+        return resultHash;
     }
 
     public async Task<bool> SolutionRoom10Async(string code)
